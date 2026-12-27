@@ -2,7 +2,7 @@
 
 **Specially made by request for user: `6VaN4!K96`**
 
-[![Support development](docs/banner.png)](https://boosty.to/lrgpp)
+[![Support development](https://raw.githubusercontent.com/druidqwerty/ZedZoneRussianModPack/97b083283893ba5638ed8be81fc7ff8acc30b87f/docs/banner.png)](https://boosty.to/lrgpp)
 
 Free and open source. The code is written by an AI; the direction, the testing and the time are mine. If the mod made your game better: [support on Boosty](https://boosty.to/lrgpp).
 

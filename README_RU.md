@@ -2,7 +2,7 @@
 
 **Специально по заказу для пользователя: `6VaN4!K96`**
 
-[![Поддержать разработку](docs/banner.png)](https://boosty.to/lrgpp)
+[![Поддержать разработку](https://raw.githubusercontent.com/druidqwerty/ZedZoneRussianModPack/97b083283893ba5638ed8be81fc7ff8acc30b87f/docs/banner-ru.png)](https://boosty.to/lrgpp)
 
 Бесплатно, исходники открыты. Код пишет нейросеть, а с меня — постановка задач, тесты и время. Если мод сделал игру лучше: [поддержать на Boosty](https://boosty.to/lrgpp).
 
